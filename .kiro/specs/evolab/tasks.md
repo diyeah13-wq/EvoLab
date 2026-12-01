@@ -166,7 +166,7 @@ Approved design decisions reflected here: Mulberry32 with three independent stre
   - [x]* 8.3 Run the benchmark and record results
     - Run the benchmark script, note ticks per second at 60 and 400 organisms and the 400-organism frame budget, and adjust placeholder numeric parameters in `energy.ts` and `presets.ts` if organisms starve or explode
     - _Requirements: 1.9, 13.11, 13.12_
-  - [-]* 8.4 Commit Milestone 1 to Git
+  - [x]* 8.4 Commit Milestone 1 to Git
     - Stage specific files by name (not `git add -A`), then commit with a message such as `feat: Milestone 1 vertical slice with seeded neuroevolution world and canvas rendering`
     - No force operations
     - _Requirements: 14.8_
