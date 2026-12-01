@@ -1,0 +1,607 @@
+{
+  "pbtResults": {
+    "2.2 Write property test for PRNG reproducibility and range": {
+      "status": "passed",
+      "lastRunTimestamp": 1796046230651
+    },
+    "3.2 Write property test for Brain output boundedness and determinism": {
+      "status": "passed",
+      "lastRunTimestamp": 1796046487010
+    },
+    "6.2 Write property test for sensor range absence encoding": {
+      "status": "passed",
+      "lastRunTimestamp": 1796050516107
+    },
+    "6.4 Write property test for obstacle and boundary containment": {
+      "status": "passed",
+      "lastRunTimestamp": 1796054596604
+    },
+    "6.7 Write property test for food consumption energy cap": {
+      "status": "passed",
+      "lastRunTimestamp": 1796056482009
+    },
+    "6.9 Write property test for reproduction offspring correctness": {
+      "status": "passed",
+      "lastRunTimestamp": 1796056809166
+    },
+    "6.10 Write property test for reproduction deferral at population cap": {
+      "status": "passed",
+      "lastRunTimestamp": 1796057085692
+    },
+    "6.11 Write property test for Foraging Efficiency well-formedness": {
+      "status": "passed",
+      "lastRunTimestamp": 1796057270443
+    },
+    "6.12 Write property test for the fitness formula": {
+      "status": "passed",
+      "lastRunTimestamp": 1796057383231
+    },
+    "7.2 Write property test for pause/resume invariance": {
+      "status": "passed",
+      "lastRunTimestamp": 1796058581807
+    }
+  },
+  "executionHistory": {
+    "1.1 Scaffold the Vite + React + TypeScript (strict) project": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796045696766
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796045880426
+      }
+    ],
+    "1.2 Initialize Git with a `.gitignore`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796045886341
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046041976
+      }
+    ],
+    "1. Project scaffolding and repository setup": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046042207
+      }
+    ],
+    "2.1 Implement Mulberry32, `RngStream`, and `deriveStreams`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046049092
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046160984
+      }
+    ],
+    "2.2 Write property test for PRNG reproducibility and range": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046161571
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046283520
+      }
+    ],
+    "2. Seeded PRNG and streams": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046283594
+      }
+    ],
+    "3.1 Implement the 8-8-2 Brain": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046283982
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046409726
+      }
+    ],
+    "3.2 Write property test for Brain output boundedness and determinism": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046410199
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046640872
+      }
+    ],
+    "3.3 Implement Genome types and mutation": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046641275
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046839110
+      }
+    ],
+    "3.4 Write property tests for mutation": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796046839383
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047723485
+      }
+    ],
+    "3. Brain and Genome": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047723575
+      }
+    ],
+    "4.1 Implement the uniform spatial grid": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047723849
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047900952
+      }
+    ],
+    "4.2 Write property test for spatial lookup equivalence": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047901550
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047986163
+      }
+    ],
+    "4.3 Define entity and world types and the default Balanced Condition": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796047986676
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796048197255
+      }
+    ],
+    "4.4 Implement the shared `createWorld`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796048197486
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796048596303
+      }
+    ],
+    "4.5 Write property test for mutation-independent Tick 0": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796048596832
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049055473
+      }
+    ],
+    "4. Spatial grid, world types, and `createWorld`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049055619
+      }
+    ],
+    "5.1 Create the engine facade and tick skeleton": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049056098
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049248805
+      }
+    ],
+    "5.2 Implement `SimulationHost` and clock": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049249177
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049437912
+      }
+    ],
+    "5.3 Wire React with `useSyncExternalStore`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049438758
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049539401
+      }
+    ],
+    "5.4 Implement the basic Canvas Renderer": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796049539825
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050037971
+      }
+    ],
+    "5.5 Implement `SimulationControls`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050038432
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050160688
+      }
+    ],
+    "5. First visible result: app, host, and canvas rendering": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050160750
+      }
+    ],
+    "6.1 Implement sensors and actions": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050161180
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050289021
+      }
+    ],
+    "6.2 Write property test for sensor range absence encoding": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050289159
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050807864
+      }
+    ],
+    "6.3 Implement sensing, brain, movement, and collision phases in `tick.ts`": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050808367
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050978536
+      }
+    ],
+    "6.4 Write property test for obstacle and boundary containment": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796050978831
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796051729902
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796052437319
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056357269
+      }
+    ],
+    "6.5 Implement metabolism and eating": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796051730584
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796051856114
+      }
+    ],
+    "6.6 Write property test for metabolic cost monotonicity": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796051856752
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796052436890
+      }
+    ],
+    "6.7 Write property test for food consumption energy cap": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056357854
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056502823
+      }
+    ],
+    "6.8 Implement reproduction, death, and extinction": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056503582
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056708111
+      }
+    ],
+    "6.9 Write property test for reproduction offspring correctness": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796056708294
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057011548
+      }
+    ],
+    "6.10 Write property test for reproduction deferral at population cap": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057012025
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057153237
+      }
+    ],
+    "6.11 Write property test for Foraging Efficiency well-formedness": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057154082
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057295251
+      }
+    ],
+    "6.12 Write property test for the fitness formula": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057295445
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057419373
+      }
+    ],
+    "6.13 Write unit tests for energy accounting, reproduction, death, and extinction": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057419966
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057546778
+      }
+    ],
+    "6.14 Implement food spawning and finalize the pipeline": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057547367
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057950873
+      }
+    ],
+    "6.15 Add a headless benchmark script": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796057951056
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058213861
+      }
+    ],
+    "6. Make organisms live: behaviour pipeline": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058214041
+      }
+    ],
+    "7.1 Write property test for determinism from seed": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058214210
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058445346
+      }
+    ],
+    "7.2 Write property test for pause/resume invariance": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058445836
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058608592
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058894596
+      },
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127317915
+      },
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127413336
+      }
+    ],
+    "7.3 Write the no-nondeterminism source scan test": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058609374
+      },
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058893924
+      }
+    ],
+    "7. Determinism guarantees": [
+      {
+        "executionId": "58351f9c-042c-42b5-a5fe-ab66e2684002",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796058894234
+      }
+    ],
+    "8.2 Run the test suite once": [
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127423040
+      },
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127536337
+      }
+    ],
+    "8. Checkpoint - Milestone 1 (visible slice)": [
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127536600
+      },
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796128202355
+      },
+      {
+        "executionId": "3a2f7493-0e8a-4b78-b613-90f14ec7eeab",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796128659436
+      }
+    ],
+    "8.3 Run the benchmark and record results": [
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796127536858
+      },
+      {
+        "executionId": "88fc0e75-c52e-4941-a321-2d2aac74b471",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796128202103
+      }
+    ],
+    "8.1 Run the app and check it visually (user-run)": [
+      {
+        "executionId": "3a2f7493-0e8a-4b78-b613-90f14ec7eeab",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796128659185
+      }
+    ],
+    "8.4 Commit Milestone 1 to Git": [
+      {
+        "executionId": "3a2f7493-0e8a-4b78-b613-90f14ec7eeab",
+        "chatSessionId": "sess_f0e8782f-0d34-4b33-9746-7e1168054068",
+        "timestamp": 1796128660046
+      }
+    ]
+  }
+}
